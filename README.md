@@ -22,7 +22,6 @@ My work spans **machine learning, deep learning, computer vision, natural langua
 - Developing and fine-tuning machine learning and deep learning models.
 - Building computer vision systems for medical imaging and real-world applications.
 - Exploring Large Language Models, multimodal AI, and agentic systems.
-- Developing NLP solutions, particularly for low-resource African languages.
 - Building end-to-end AI applications and deploying production-ready models.
 
 I'm particularly interested in **AI for healthcare, agriculture, responsible AI, and advancing AI research and innovation in Africa.**
