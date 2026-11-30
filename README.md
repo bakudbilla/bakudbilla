@@ -57,9 +57,6 @@ I'm particularly interested in **AI for healthcare, agriculture, responsible AI,
 ### LLMs, Agents & Retrieval-Augmented Generation
 
 <p>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP-6E40C9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LoRA_Fine--tuning-8A2BE2?style=for-the-badge" />
 </p>
