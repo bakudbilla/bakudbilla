@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!# **BERNICE AWINPANG AKUDBILLA**
+ **BERNICE AWINPANG AKUDBILLA**
 ### Machine Learning Engineer | AI Researcher
 
 <p align="center">
@@ -90,55 +90,6 @@ I'm particularly interested in **AI for healthcare, agriculture, responsible AI,
 
 ---
 
-## Featured Projects
-
-### 1. SuSufDoctor | Healthcare AI
-
-AI-assisted chest X-ray reporting and clinical decision-support system.
-
-- Fine-tuned a vision-language model for chest X-ray report generation.
-- Explored longitudinal comparison of patient imaging and reports.
-- Built an end-to-end application with FastAPI and React.
-- Focused on supporting radiologists in resource-constrained healthcare settings.
-
-**Technologies:** PyTorch, Hugging Face, SmolVLM, LoRA, FastAPI, React.
-
-[View Repository](YOUR_SUSUFDOCTOR_REPOSITORY_URL)
-
-### 2. BraTS-Africa | Medical Imaging Research
-
-**Beyond Glioma Segmentation: Uncertainty-Aware Detection of Atypical Brain Tumor Cases in BraTS Africa Dataset.**
-
-- Investigated atypical brain tumour cases beyond conventional glioma segmentation.
-- Explored uncertainty-aware approaches to improve model reliability.
-- Focused on challenges associated with medical AI in African and low-resource settings.
-
-**Focus:** Medical Imaging, Computer Vision, Uncertainty-Aware AI.
-
-[View Repository](YOUR_BRATS_REPOSITORY_URL)
-
-### 3. Water Quality Prediction | Applied Machine Learning
-
-- Developed neural network-based models for water quality prediction.
-- Worked with environmental datasets to explore predictive modelling.
-- Contributed to research on data-driven environmental monitoring.
-
-**Technologies:** Python, TensorFlow, Pandas, NumPy.
-
-[View Repository](YOUR_WATER_QUALITY_REPOSITORY_URL)
-
-### 4. Crop Prediction | AI for Agriculture
-
-- Developed machine learning models for agricultural prediction.
-- Explored Random Forest approaches for crop-related prediction tasks.
-- Applied data-driven methods to agricultural decision support.
-
-**Technologies:** Python, Scikit-learn, Pandas.
-
-[View Repository](YOUR_CROP_PROJECT_REPOSITORY_URL)
-
----
-
 ## Research Interests
 
 - **Healthcare AI:** Medical imaging, clinical decision support, and trustworthy AI.
@@ -169,15 +120,15 @@ Some of my engagements include:
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=bakudbilla&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bakudbillaE&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bakudbilla&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=bakudbillaE&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=bakudbilla&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bakudbillaE&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bakudbilla&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
 
 ---
