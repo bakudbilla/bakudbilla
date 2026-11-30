@@ -1,6 +1,3 @@
-## Hi there 👋
-
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:7C3AED&height=200&section=header&text=Bernice%20Awinpang%20Akudbilla&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%7C%20AI%20Researcher&descAlignY=58&descSize=16" width="100%" />
 </p>
